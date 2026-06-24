@@ -1,0 +1,87 @@
+.completed{
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.heading{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.filterBtn{
+  width: auto;
+  height: auto;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px;
+  background-color: rgb(241, 241, 241); 
+}
+
+.activeBtn{
+ width: auto;
+  height: auto;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px;
+  background-color: rgb(168, 165, 165); 
+}
+
+.inputsearch{
+  width: 100vw;
+  display: flex;
+}
+
+.inputTask{
+  flex:12;
+  padding: 0%;
+  margin: 0%;
+  margin-left: 20px;
+}
+
+.searchTask{
+  flex: 3;
+}
+
+.inputTask input{
+  width: 70%;
+  box-sizing: border-box;
+}
+
+.inputTask button{
+  width: 20%;
+  box-sizing: border-box;
+}
+
+.searchTask input{
+  width: 95%;
+  box-sizing: border-box;
+}
+
+.taskCount{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.tasks{
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  gap: 25px;
+}
+
+.taskCard{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
